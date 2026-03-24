@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login-box">
+<h2>🚴 Dashboard BikeShop</h2>
+<p>Sistema simples</p>
+
+<input type="text" id="bike" placeholder="Nome da bike">
+<button onclick="addBike()">Adicionar</button>
+
+<ul id="list"></ul>
+
+</div>
+
+<script>
+function addBike(){
+let bike = document.getElementById("bike").value;
+let list = document.getElementById("list");
+
+let li = document.createElement("li");
+li.textContent = bike;
+list.appendChild(li);
+}
+</script>
+
+</body>
+</html>
